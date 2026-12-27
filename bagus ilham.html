@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- saved from url=(0050)file:///C:/Users/Hype/Documents/bagus%20ilham.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Jaya</title>
+  <link rel="stylesheet" href="./bagus ilham_files/bagus ilham.css">
+</head>
+<body>
+
+  <header>
+    <h1>TOKO JAYA</h1>
+    <nav>
+      <a href="file:///C:/Users/Hype/Documents/bagus%20ilham.html#beranda">Beranda</a>
+      <a href="file:///C:/Users/Hype/Documents/bagus%20ilham.html#produk">Produk</a>
+      <a href="file:///C:/Users/Hype/Documents/bagus%20ilham.html#tentang">Tentang Kami</a>
+      <a href="file:///C:/Users/Hype/Documents/bagus%20ilham.html#kontak">Kontak</a>
+      <button id="keranjangBtn">Keranjang (0)</button>
+    </nav>
+  </header>
+
+  <section id="beranda" class="banner">
+    <h2>Selamat Datang di Toko Jaya</h2>
+    <p>Temukan koleksi produk terbaik dengan harga terjangkau!</p>
+    <a href="file:///C:/Users/Hype/Documents/bagus%20ilham.html#produk" class="btn">Lihat Produk</a>
+  </section>
+
+  <section id="produk">
+    <h2>Daftar Produk Pilihan</h2>
+
+    <div class="kontrol">
+      <input type="text" id="cari" placeholder="Cari produk...">
+      <select id="filter">
+        <option value="semua">Semua Kategori</option>
+        <option value="topi">Topi</option>
+        <option value="pakaian">Pakaian</option>
+        <option value="aksesoris">Aksesoris</option>
+      </select>
+    </div>
+
+    <div id="daftarProduk" class="produk-grid"><div class="kartu">
+      <img src="./bagus ilham_files/wel.jpg" alt="Topi Rimba">
+      <h3>Topi Rimba</h3>
+      <p class="kategori">topi</p>
+      <p class="harga">Rp125.000</p>
+      <button onclick="tambahKeranjang(1)">Beli Sekarang</button>
+    </div><div class="kartu">
+      <img src="./bagus ilham_files/adat.jpg" alt="Baju Adat">
+      <h3>Baju Adat</h3>
+      <p class="kategori">pakaian</p>
+      <p class="harga">Rp500.000</p>
+      <button onclick="tambahKeranjang(2)">Beli Sekarang</button>
+    </div><div class="kartu">
+      <img src="./bagus ilham_files/jam.jpg" alt="Jam Tangan">
+      <h3>Jam Tangan</h3>
+      <p class="kategori">aksesoris</p>
+      <p class="harga">Rp550.000</p>
+      <button onclick="tambahKeranjang(3)">Beli Sekarang</button>
+    </div><div class="kartu">
+      <img src="./bagus ilham_files/hihu3.jpg" alt="Kemeja Polos">
+      <h3>Kemeja Polos</h3>
+      <p class="kategori">pakaian</p>
+      <p class="harga">Rp200.000</p>
+      <button onclick="tambahKeranjang(4)">Beli Sekarang</button>
+    </div><div class="kartu">
+      <img src="./bagus ilham_files/yes.jpg" alt="Celana Chino">
+      <h3>Celana Chino</h3>
+      <p class="kategori">pakaian</p>
+      <p class="harga">Rp175.000</p>
+      <button onclick="tambahKeranjang(5)">Beli Sekarang</button>
+    </div><div class="kartu">
+      <img src="./bagus ilham_files/pi12.webp" alt="Topi Kasual">
+      <h3>Topi Kasual</h3>
+      <p class="kategori">topi</p>
+      <p class="harga">Rp65.000</p>
+      <button onclick="tambahKeranjang(6)">Beli Sekarang</button>
+    </div><div class="kartu">
+      <img src="./bagus ilham_files/sepatuu.webp" alt="Sneakers Casual">
+      <h3>Sneakers Casual</h3>
+      <p class="kategori">aksesoris</p>
+      <p class="harga">Rp275.000</p>
+      <button onclick="tambahKeranjang(7)">Beli Sekarang</button>
+    </div><div class="kartu">
+      <img src="./bagus ilham_files/tass1.jpg" alt="Tas Kanvas">
+      <h3>Tas Kanvas</h3>
+      <p class="kategori">aksesoris</p>
+      <p class="harga">Rp150.000</p>
+      <button onclick="tambahKeranjang(8)">Beli Sekarang</button>
+    </div></div>
+  </section>
+
+  <section id="keranjang">
+    <h2>Keranjang Belanja</h2>
+    <div id="isiKeranjang">Keranjang masih kosong.</div>
+    <h3>Total: Rp<span id="total">0</span></h3>
+    <button id="checkoutBtn">Lanjut Checkout</button>
+  </section>
+
+  <section id="checkout">
+    <h2>Checkout</h2>
+    <form id="formCheckout">
+      <input type="text" id="nama" placeholder="Nama Lengkap">
+      <input type="text" id="telepon" placeholder="Nomor Telepon">
+      <textarea id="alamat" placeholder="Alamat Lengkap"></textarea>
+
+      <select id="pembayaran">
+        <option value="">Pilih Pembayaran</option>
+        <option value="COD">COD</option>
+        <option value="Transfer">Transfer</option>
+      </select>
+
+      <div id="ringkasan"></div>
+      <button type="submit">Kirim Pesanan</button>
+    </form>
+  </section>
+
+  <section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>Toko Jaya adalah toko online simulasi yang menyediakan berbagai kebutuhan fashion dengan harga terjangkau.</p>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <p>Instagram: @tokojaya</p>
+    <p>WhatsApp: 082167984321/p&gt;
+  </p></section>
+
+  <footer>
+    <p>© 2026 Toko Jaya</p>
+  </footer>
+
+  <script src="./bagus ilham_files/bagus ilham.js" defer=""></script>
+
+</body></html>
